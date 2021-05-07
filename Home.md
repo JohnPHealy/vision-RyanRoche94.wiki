@@ -60,7 +60,9 @@ hopefully, the use of so many different assets and code doesn't affect my overal
       
 
 
+itch io link- https://ryanroche1994.itch.io/visionassignment
 
+you will get some errors for certain files when downloading just skip as they don't affect the game once fully downloaded I've used the link in an incognito browser and it worked fine hopefully it works for you if not just message me and I can turn it into playable on the browser
  
 
 
