@@ -6,35 +6,35 @@ The connection between the assignment requirement of vision and the game is the 
 The game is about a village that lost its vision due to evil summoners who had a hideout not far from the village. You are told about the potion they keep in this hideout which can bring back the vision of the village so you the only member of the village who has vision fight to get the potion. 
 
  Controls-
- a to walk left 
- d to walk right 
- s to crouch
- left mouse button to attack ( 1 strike kill)
- space to jump
+ (A to walk left) 
+ (D to walk right) 
+ (S to crouch)
+ (left mouse button to attack ( 1 strike kill))
+ (space to jump)
 
 problems-
 there are a lot of things I didn't have time to fix or complete below is a list of things I feel could be fixed and added.
 
-FIX- enemies could have animations and flip 
-     the patrol could be implemented better
-     the crouch could be fixed by adjusting the ceiling check and adjusting the colliders
-     the hierarchy could be a lot cleaner and managed better
-     the movement and jump could be tweaked for a smoother experience 
-     the enemy lies on the ground once killed you will need to jump over them 
+FIX- Enemies could have animations and flip. 
+     The patrol could be implemented better.
+     The crouch could be fixed by adjusting the ceiling check and adjusting the colliders.
+     The hierarchy could be a lot cleaner and managed better.
+     The movement and jump could be tweaked for a smoother experience. 
+     The enemy lies on the ground once killed you will need to jump over them. 
 
-ADDS-A UI system could be added
-      parallax background would be a nice addition
-      health code for the player is needed 
-      an attack script for enemies could be added
-      props and a bit more environment would bring life to the game
-      an inventory system would be a good addition to the potions you collect  
+ADDS- A UI system could be added.
+      A parallax background would be a nice addition.
+      Health code for the player is needed. 
+      An attack script for enemies could be added.
+      Props and a bit more environment would bring life to the game.
+      An inventory system would be a good addition to the potions you collect.  
 
 tip/info-
-once you crouch under an object you can stand up to move faster as the ceiling check doesn't work properly when you walk over the potion it will.
+Once you crouch under an object you can stand up to move faster as the ceiling check doesn't work properly.
 
-disappear which means you've collected it this will be indicated in the console in the unity project.
+When you walk over the potion it will disappear which means you've collected it this will be indicated in the console in the unity project.
 
-enemies will push you back as they have a higher mass but will die with one strike.  
+Enemies will push you back as they have a higher mass but will die with one strike.  
 
 References-
 
